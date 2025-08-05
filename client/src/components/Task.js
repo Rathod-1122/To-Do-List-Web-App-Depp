@@ -5,7 +5,7 @@ function Task() {
   const taskRef = useRef();
   const [tasks, setTasks] = useState([]);
 
-  axios.defaults.baseURL = 'http://localhost:5000';
+  // axios.defaults.baseURL = 'http://localhost:5000';
 
   const fetchTasks = async () => {
     const res = await axios.get('/fetchTasks');

@@ -2,6 +2,7 @@
 const express = require('express');
 const mongoose = require('mongoose');
 const cors = require('cors');
+const path = require('path')
 const dotenv=require('dotenv')
 dotenv.config();
 const app = express();
@@ -11,6 +12,9 @@ app.use(express.json());
 
 
 app.listen(5000, () => console.log('Server running on port 5000'));
+
+// ------------ Code for deployment -----------------
+app.use(express.static(path.join(__dirname,"./client/build")))
 
 
 //-----Data Base Part----------//
